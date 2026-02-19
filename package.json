@@ -1,0 +1,23 @@
+{
+  "name": "sium-core",
+  "version": "1.0.0",
+  "description": "The Universal Coefficient of Systemic Friction.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "math",
+    "economics",
+    "friction",
+    "sium",
+    "coefficient",
+    "latency",
+    "physics",
+    "science",
+    "business"
+  ],
+  "author": "Abdulsamad Opeyemi Akinloye (Mr. Ola)",
+  "license": "MIT"
+}
